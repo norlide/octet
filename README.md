@@ -2,6 +2,8 @@
 
 Octet est une application Windows qui analyse un lecteur ou un dossier et représente la taille de ses fichiers. L’analyse se fait sur le PC, sans envoyer de données.
 
+Une application de [Norlide](https://norlide.com/), studio de développement indépendant.
+
 ## Explorer
 
 1. Ouvrez `bin\portable\Octet.exe`, puis sélectionnez un lecteur ou cliquez sur **Choisir un dossier**.
