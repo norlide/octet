@@ -39,3 +39,9 @@ Ils vérifient notamment les totaux de taille et de fichiers d’un dossier à l
 symboliques ignorés, l’annulation, la recherche sans accents et l’affichage des tailles (« 1 Mo » et jamais
 « 1000 Ko »). À chaque envoi sur GitHub, la CI lance ces tests puis compile l’exécutable portable
 (artefact `Octet-win-x64`).
+
+## Licence
+
+Copyright (C) 2026 Louis Zanoni.
+
+Octet est un logiciel libre distribué sous la [licence publique générale GNU v3.0](LICENSE) : vous pouvez l’utiliser, l’étudier, le modifier et le redistribuer, à condition que toute version distribuée, modifiée ou non, reste sous GPL-3.0 et soit fournie avec son code source. Il est fourni sans aucune garantie.
